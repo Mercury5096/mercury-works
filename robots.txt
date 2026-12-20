@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mercury5096.github.io/mercury-works/sitemap.xml
