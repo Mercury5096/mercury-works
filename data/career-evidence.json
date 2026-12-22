@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T09:20:58.380Z",
+  "generatedAt": "2026-12-22T09:18:19.049Z",
   "mode": "public",
   "sourceProfile": "https://mercury5096.github.io/mercury-lab/ai-profile.json",
   "siteUrl": "https://mercury5096.github.io/mercury-works/",
@@ -2162,12 +2162,12 @@
       },
       "category": "AI Workflow & Unity Game Research",
       "summary": {
-        "zh": "以 Unity 2D 恐怖探索遊戲《銘印病棟：殘像》研究 AI 輔助開發流程。Mercury 負責企劃、功能規格、AI 工具協調及整合測試，與組員完成 1F、B1、FN 三層基礎地圖、跨樓層移動與遊戲內手機系統。",
-        "en": "The Imprinted: Residual is a 2D Unity horror exploration game used to study AI-assisted development. Mercury led planning, feature specifications, AI tool coordination and integration testing. The team completed foundational maps for 1F, B1 and FN, cross-floor navigation and an in-game phone system."
+        "zh": "《銘印病棟：殘像》是一款以 AI 輔助開發流程完成的 Unity 2D 恐怖探索解謎遊戲。Mercury 在三人團隊中負責企劃、功能規格、AI 工程協調及整合測試，共同完成課程展示版，並提供 WebGL 線上遊玩與 Windows 下載。",
+        "en": "The Imprinted: Residual is a Unity 2D horror exploration and puzzle game developed through an AI-assisted workflow. Mercury led planning, feature specifications, AI engineering coordination and integration testing within a three-person team. The completed course exhibition build is available for WebGL play and Windows download."
       },
       "showcase": {
-        "zh": "《銘印病棟：殘像》以廢棄醫院為探索場景，整合樓層地圖、場景移動及遊戲內手機系統。Mercury 負責世界觀與功能需求規劃，透過 VS Code、Unity MCP、Copilot 與 Codex 協調 AI 工程任務，並進行功能整合、問題回報及視覺驗收。團隊成員分別負責 1F／B1 地圖、FN 樓層及手機素材整合，完成三層基礎地圖與跨樓層串接。此專案亦將 AI 工程師協作、人工驗證與團隊素材整合納入實作研究。",
-        "en": "Players explore an abandoned hospital across connected floors and use an in-game phone. Mercury developed the world and feature requirements, coordinated AI-assisted coding through VS Code, Unity MCP, Copilot and Codex, and handled integration, issue reporting and visual review. Teammates worked on the 1F/B1 and FN maps and phone assets. The prototype supports a practical study of AI-assisted development, human testing and team asset integration."
+        "zh": "在廢棄病院醒來後，玩家透過俯視角像素場景探索 1F、B1 與 FN，以遊戲內手機拍攝異常現象，從記憶殘像、病歷與環境線索拼湊過去。作品結合心理恐怖、探索解謎及碎片敘事，已完成可遊玩的課程展示版。官方網站提供遊戲預告、玩法介紹、WebGL 線上遊玩及 Windows 遊戲包下載。",
+        "en": "Awakening in an abandoned hospital, players explore 1F, B1 and FN through top-down pixel-art environments, use an in-game phone to capture anomalies, and piece together the past through memory fragments, medical records and environmental clues. Combining psychological horror, exploration, puzzles and fragmented storytelling, the completed course exhibition build is accompanied by an official website with gameplay details, a trailer, WebGL access and a Windows download."
       },
       "role": {
         "zh": "Mercury 負責遊戲企劃與功能需求、主要 AI 工程協調、MCP 協作、功能與視覺驗收、問題回報及成果整合。",
@@ -2178,12 +2178,12 @@
         "en": "Game planning and feature requirements, coordination of AI-assisted development through MCP, functional testing, visual review, issue reporting and project integration."
       },
       "completion": {
-        "zh": "1F、B1、FN 三層基礎地圖、跨樓層串接及遊戲內手機系統",
-        "en": "Foundational maps for 1F, B1 and FN, cross-floor navigation and an in-game phone system"
+        "zh": "已完成 Unity 2D 遊戲課程展示版，提供 WebGL 線上遊玩、Windows 下載及官方網站",
+        "en": "Completed Unity 2D course exhibition build, with WebGL play, Windows download and an official website"
       },
       "deliverables": {
-        "zh": "1F、B1、FN 三層基礎地圖、跨樓層串接及遊戲內手機系統",
-        "en": "Foundational maps for 1F, B1 and FN, cross-floor navigation and in-game phone system"
+        "zh": "1F、B1、FN 三層探索地圖、跨樓層移動、手機蒐證、記憶殘像與環境碎片敘事；WebGL 網頁版、Windows 展示版、官方網站及遊戲預告片。",
+        "en": "Three connected exploration areas (1F, B1 and FN), in-game phone evidence capture, memory fragments and environmental storytelling; WebGL and Windows exhibition builds, an official website and a game trailer."
       },
       "collaboration": {
         "zh": "Mercury 負責企劃、AI 工程對接與整合驗收；郭雯靜負責 1F／B1 地圖及資料查詢；綿羊負責 FN 地圖與手機素材整合。AI 工具協作包含 VS Code、Unity MCP、Copilot、Codex、Antigravity、Flow 與 GPT。",
@@ -2259,7 +2259,24 @@
         }
       },
       "tools": [],
-      "evidence": [],
+      "evidence": [
+        {
+          "label": "遊戲官方網站",
+          "url": "https://mercury5096.github.io/the-imprinted-website/"
+        },
+        {
+          "label": "線上遊玩（WebGL）",
+          "url": "https://mercury5096.github.io/the-imprinted-website/webgl/index.html"
+        },
+        {
+          "label": "下載 Windows 展示版（ZIP · 約 201 MB）",
+          "url": "https://github.com/Mercury5096/the-imprinted-website/releases/download/build-720/TheImprintedResidual-Build720.zip"
+        },
+        {
+          "label": "觀看官方遊戲預告片",
+          "url": "https://youtu.be/QaBO6AkxVkM"
+        }
+      ],
       "url": "https://mercury5096.github.io/mercury-works/works/MW-024/"
     }
   ]
